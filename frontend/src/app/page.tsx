@@ -20,7 +20,7 @@ export default function Home() {
     <div className="space-y-8">
       {/* Header */}
       <div>
-        <h1 className="text-3xl font-bold text-gray-900">Pulse</h1>
+        <h1 className="text-3xl font-bold text-gray-900">Dashboard</h1>
         <p className="text-gray-500 mt-2">Monitor Kilwa data processing and sentiment analysis across the pipeline.</p>
       </div>
 
